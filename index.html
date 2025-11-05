@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Amigable - Registro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Registro de Usuario</h1>
+        <form id="formulario" novalidate>
+            
+            <div class="grupo-campo">
+                <label for="email">Correo Electrónico:</label>
+                <input type="email" id="email" name="email" required>
+                <span class="error-texto" aria-live="polite"></span>
+            </div>
+
+            <div class="grupo-campo">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required pattern="[A-Za-z\s]+">
+                <span class="error-texto" aria-live="polite"></span>
+            </div>
+
+            <div class="grupo-campo">
+                <label for="edad">Edad:</label>
+                <input type="number" id="edad" name="edad" required min="1" max="150">
+                <span class="error-texto" aria-live="polite"></span>
+            </div>
+
+            <div class="grupo-campo">
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" name="telefono" required pattern="[0-9]{7,10}">
+                <span class="error-texto" aria-live="polite"></span>
+            </div>
+
+            <div class="grupo-campo">
+                <label for="fecha">Fecha (YYYY-MM-DD):</label>
+                <input type="date" id="fecha" name="fecha" required>
+                <span class="error-texto" aria-live="polite"></span>
+            </div>
+
+            <button type="submit">Enviar Registro</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
